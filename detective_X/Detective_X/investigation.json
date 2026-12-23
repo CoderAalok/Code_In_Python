@@ -17,7 +17,7 @@
                 "Missing keycard slot #7",
                 "Wine glass with lipstick at seat 4",
                 "Staff roster: 3 names on night duty",
-                "Crumpled note: '11:30 PM \u2014 east exit'",
+                "Crumpled note: '11:30 PM — east exit'",
                 "Muddy shoe marks on window ledge"
             ],
             "Suspects": [
@@ -118,6 +118,29 @@
             },
             "Scores": 50,
             "Progress": 100
+        }
+    ],
+    "P0004": [
+        {
+            "Detective": "H",
+            "Case": "case_003",
+            "Title": "the poisoned professor",
+            "Difficulty": "hard",
+            "Location": "university",
+            "Evidence": [],
+            "Suspects": [],
+            "Contradictions": [],
+            "Comparisons": [],
+            "Hints": {
+                "Available": [
+                    "hint_1",
+                    "hint_2",
+                    "hint_3"
+                ],
+                "Used": []
+            },
+            "Scores": 0,
+            "Progress": 0
         }
     ]
 }

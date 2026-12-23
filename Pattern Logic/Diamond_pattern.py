@@ -39,13 +39,13 @@
 # """
 
 # simplify logic
-def diamond(n: int):
-    for i in range(1, n):
-        print(" "*(n-i) + "* "*i)
-    for i in range(n):
-        print(" "*i + "* "*(n-i))
+# def diamond(n: int):
+#     for i in range(1, n):
+#         print(" "*(n-i) + "* "*i)
+#     for i in range(n):
+#         print(" "*i + "* "*(n-i))
         
-diamond(5)
+# diamond(5)
 
 # # Similarly it's hollow
 # # def hollowDiamondPattern(n):
@@ -121,3 +121,29 @@ diamond(5)
 #         print()
 
 # hollowDiamondPattern(5)
+
+
+
+
+# def Diamond(num):
+#     """Odd input give good result...!"""
+#     for i in range(num):
+#         for j in range(num):
+#             if abs(i-num//2) + abs(j-num//2) <= num//2:
+#                 print("*", end="")
+#             else:
+#                 print(" ", end="")
+#         print()
+# Diamond(11)
+
+
+# def Butterfly(num):
+#     for i in range(num):
+#         for j in range(num):
+#             if abs(j-num//2) >= abs(i-num//2):
+#                 print("*", end="")
+#             else:
+#                 print(" ", end="")
+#         print()
+
+# Butterfly(11)

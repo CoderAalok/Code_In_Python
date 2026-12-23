@@ -65,7 +65,7 @@ Below some Special Sequences character are:
 
 ● fullmatch: It is a function that check whether it exactly matched with entire string.
 
-● findall: It is a function that find all occurrences of pattern from entire string and stored into a list.
+● findall: It is a function that find all occurrences of pattern from entire string and stored into a list or extracts all matching.
 
 ● finditer: It is a function that find all occurrences of pattern from entire string  and gives an iterable object of its.
 

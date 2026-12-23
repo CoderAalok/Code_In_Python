@@ -156,3 +156,23 @@
 #     print(f"The given number {N} is not a Fibonacci's Series.")
 
 '''Nth multiple of a number in Fibonacci Series'''
+
+
+def fibonaaci(num: int):
+    n1, n2 = 0, 1
+    # fibo = []
+    # while n1 < num:
+    #     fibo.append(n1)
+    #     n1, n2 = n2, n1 + n2
+
+    # return fibo
+    
+    if num <= 1:
+        return num
+
+    else:
+        return fibonaaci(num - 1) + fibonaaci(num - 2)
+
+
+for _ in range(5):
+    print(fibonaaci(5))

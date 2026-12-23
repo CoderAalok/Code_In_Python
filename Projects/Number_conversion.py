@@ -326,5 +326,5 @@ class HexadecimalNumberSystem:
         return decimal
 
 
-binary = BinaryNumberSystem('10011').binary_decimal()
+binary = BinaryNumberSystem('001100').binary_octal()
 print(binary)

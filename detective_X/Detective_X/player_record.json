@@ -5,7 +5,7 @@
         "Cases_Won": 1,
         "Cases_Lost": 0,
         "XP": 430,
-        "Rating": "\u2605\u2605\u2605\u2605\u2606",
+        "Rating": "★★★★☆",
         "Pending_Cases": [
             "case_001"
         ],
@@ -20,7 +20,7 @@
         "Cases_Won": 1,
         "Cases_Lost": 0,
         "XP": 405,
-        "Rating": "\u2605\u2605\u2605\u2605\u2606",
+        "Rating": "★★★★☆",
         "Pending_Cases": [],
         "Active_Case": null,
         "Completed_Cases": [
@@ -38,6 +38,19 @@
             "case_003"
         ],
         "Active_Case": null,
+        "Completed_Cases": []
+    },
+    "P0004": {
+        "Name": "H",
+        "Rank": "Rookie",
+        "Cases_Won": 0,
+        "Cases_Lost": 0,
+        "XP": 0,
+        "Rating": 0,
+        "Pending_Cases": [
+            "case_003"
+        ],
+        "Active_Case": "case_003",
         "Completed_Cases": []
     }
 }

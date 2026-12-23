@@ -17,12 +17,10 @@ user_data = [
 ]
 
 
-filename = "safe.pkl"
-with open(filename, "wb")as fw:
-    pickle.dump(user_data, fw)
+# FILENAME = 'Advanced Python/user_data.pkl'
+# # with open(FILENAME, 'wb') as fw:
+# #     pickle.dump(user_data, fw)
 
-with  open(filename, "rb")as fr:
-    print(pickle.load(fr))
-
-
-
+# with open(FILENAME, 'rb') as fr:
+#     data = pickle.load(fr) 
+#     print(data)

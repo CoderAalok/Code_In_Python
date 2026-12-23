@@ -113,9 +113,9 @@
 
 #BankAccount Simulator
 import captcha
-class Account:
+class BankAccount:
     def __init__(self):
-        self.balance = 0.0
+        self.__balance = 0.0
 
     def get_deposit(self):
 
@@ -130,11 +130,11 @@ class Account:
                 print("❌ Invalid input. Please tryagain!")
                 continue
 
-            self.balance += deposit
+            self.__balance += deposit
             print("--------------------------------------")
             print(f"Successully deposit Rs.{deposit}.")
             print("--------------------------------------")
-            print(f"Your Current balance is Rs.{self.balance}.")
+            print(f"Your Current balance is Rs.{self.__balance}.")
             print("--------------------------------------")
             break
 
@@ -149,7 +149,7 @@ class Account:
                 i += 1
                 continue
 
-            if withdraw > self.balance:
+            if withdraw > self.__balance:
                 print("⚠️ Insufficient your bank balance!")
                 i += 1
                 continue
@@ -159,11 +159,11 @@ class Account:
                 i += 1
                 continue
 
-            self.balance -= withdraw
+            self.__balance -= withdraw
             print("--------------------------------------")
             print(f"\n✅Successfully Withdraw Rs.{withdraw}.")
             print("--------------------------------------")
-            print(f"Your current bank balance: Rs.{self.balance}.")
+            print(f"Your current bank balance: Rs.{self.__balance}.")
             print("--------------------------------------")
             return True
 
@@ -173,7 +173,7 @@ class Account:
     
     def get_balance(self):
         print("--------------------------------------")
-        print(f"🏦Your current bank balance is {self.balance}.")
+        print(f"🏦Your current bank balance is {self.__balance}.")
         print("--------------------------------------")
 
 Encryption = {}
@@ -216,7 +216,7 @@ if confirm == 'yes':
         break
 
     print("Successfully your account open.......")
-    bank = Account()
+    bank = BankAccount()
 
     while True:
         try:
