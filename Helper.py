@@ -3,33 +3,25 @@ NUMBER_PATTERN = r'\d+'
 
 class ASCII:
     def capital_letter(self, nums):
-        ascii_map = {}
-        
-        if nums:
+        if nums and all(65 <= int(n) <= 90 for n in nums):
             for num in nums:
-                ascii_map[num] = chr(int(num))
+                print(f"{num} : {chr(int(num))}")
+        
+        # By default
         else:
             for num in range(65, 91):
-                ascii_map[num] = chr(num)
+                print(f"{num} : {chr(num)}")
 
-        for num, letter in ascii_map.items():
-            print(f"{num} : {letter}")
-            
 
     def small_letter(self, nums):
-        ascii_map = {}
-        
-        if nums:
+        if nums and all(97 <= int(n) <= 122 for n in nums):
             for num in nums:
-                ascii_map[num] = chr(int(num))
+                print(f"{num} : {chr(int(num))}")
+        
+        # By default
         else:
             for num in range(97, 123):
-                ascii_map[num] = chr(num)
-
-        for num, letter in ascii_map.items():
-            print(f"{num} : {letter}")
-            
-
+                print(f"{num} : {chr(num)}")
 
 LETTERS = {
     'CAPITAL': ASCII().capital_letter, 
@@ -45,10 +37,8 @@ def main():
 
         for value in user.split():
             if LETTERS.get(value):
-                print(number)
                 LETTERS[value](number)
-                return 
-                
+                return
         else:
             print(f"Sorry! I cannot help you to convert '{user}' into ASIIC")
             isTrue = False
